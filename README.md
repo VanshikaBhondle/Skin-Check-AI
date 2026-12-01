@@ -2,7 +2,7 @@
 
 An AI skin-health assistant that combines **your pretrained image classifier** with a **vision AI** (free **Groq** or **Google Gemini**, or **Claude**). Upload (or take) a photo of a skin concern, add a few details, and get:
 
-- **Trained model prediction**: an EfficientNet model you train yourself (see `GUIDE.md`) predicts the condition with a confidence score
+- **Pretrained model prediction**: an EfficientNet  pretrained model  (see `GUIDE.md`) predicts the condition with a confidence score
 - **AI review**: Claude checks the model's prediction against the photo and ranks possible conditions with reasons
 - **What the AI sees** in the photo, common causes, a gentle care routine and lifestyle tips
 - **Urgency level** (routine / see a doctor soon / get help now) with clear "when to see a doctor" advice
