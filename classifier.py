@@ -1,4 +1,4 @@
-"""Runs YOUR trained model (models/skin_model.onnx) - no PyTorch needed, only onnxruntime.
+"""Runs Pretrained model (models/skin_model.onnx) - no PyTorch needed, only onnxruntime.
 
 Preprocessing here must match the evaluation transform in training/train.py:
 resize shorter side -> center crop -> scale to 0..1 -> normalize with the model's mean/std.
